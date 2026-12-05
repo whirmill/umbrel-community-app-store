@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-simplex-xftp
 category: networking
 name: SimpleX XFTP Relay
-version: "7.0.1-2"
+version: "7.1.0"
 tagline: Private SimpleX file relay
 description: >-
   Runs a private SimpleX File Transfer Protocol relay on Umbrel for encrypted
@@ -21,7 +21,7 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  Updates the connection-details page sidecar from nginx 1.29.6 to the stable
-  1.30.6 Alpine image, pinned by immutable digest, for upstream nginx security
-  fixes. The relay server image, identity, state, app password, and ports are
-  unchanged.
+  Updates the SimpleX XFTP relay server to v7.1.0 and the connection-details
+  page sidecar to nginx 1.30.8-alpine, both pinned by immutable digest.
+  Preserves the relay identity, state, stored file chunks, app password, 20 GB
+  quota, and ports.

@@ -8,7 +8,7 @@ their configured WebRTC/STUN/TURN infrastructure.
 
 ## Runtime layout
 
-- `server`: upstream `simplexchat/smp-server:v7.0.1`, pinned to
+- `server`: upstream `simplexchat/smp-server:v7.1.0`, pinned to
   the verified multi-architecture OCI digest.
 - `status`: local connection-details page, reachable through the
   authenticated Umbrel app proxy on port `5230`.
