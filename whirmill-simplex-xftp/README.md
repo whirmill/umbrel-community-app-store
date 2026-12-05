@@ -6,7 +6,7 @@ images, videos, documents, and voice messages.
 
 ## Runtime
 
-- Official `simplexchat/xftp-server:v7.0.1` image pinned to its verified
+- Official `simplexchat/xftp-server:v7.1.0` image pinned to its verified
   multi-architecture digest.
 - Umbrel host binding on TCP `7443` to container TCP `443`.
 - Persistent configuration, server state, and file storage.

@@ -7,7 +7,7 @@ services:
       APP_PORT: 80
 
   server:
-    image: simplexchat/xftp-server:v7.0.1@sha256:69a7f95746bb3c094ac36154ee8e7a8f552b5d9231587b88e6699d089003d26b
+    image: simplexchat/xftp-server:v7.1.0@sha256:9096b5b6ebb5542dab3bc9762682df21c8bf6143473c4ac9499320361c6e45b8
     restart: on-failure
     init: true
     environment:
@@ -42,7 +42,7 @@ services:
       start_period: 30s
 
   status:
-    image: nginx:1.30.6-alpine@sha256:583b7f2fce1cdb8da5ad5c39ebd3c33b98b87d493190e548bdee1fa8c619c311
+    image: nginx:1.30.8-alpine@sha256:8eb04fe3b385090e9aa02961f77398ad09b6bf33ab07f6669a5bb7acce22c0d3
     restart: on-failure
     depends_on:
       server:
