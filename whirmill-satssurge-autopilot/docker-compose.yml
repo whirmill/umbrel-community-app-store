@@ -4,7 +4,7 @@ services:
       APP_HOST: whirmill-satssurge-autopilot_server_1
       APP_PORT: 8080
   server:
-    image: ghcr.io/whirmill/umbrel-satssurge-autopilot:0.14.38@sha256:6bee737b930a258b933b5bde3ef15a5f50f056037a29676caff664eb2c48a2f9
+    image: ghcr.io/whirmill/umbrel-satssurge-autopilot:0.14.39@sha256:1f1dd2b55c7906f84feadc5fd8a6f17447d39dbb19e9ba5af73e9074b6db6801
     container_name: whirmill-satssurge-autopilot_server_1
     restart: on-failure
     init: true

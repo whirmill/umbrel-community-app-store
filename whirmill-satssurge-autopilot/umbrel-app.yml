@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-satssurge-autopilot
 category: finance
 name: SatsSurge Autopilot
-version: "0.14.38"
+version: "0.14.39"
 tagline: An evidence-driven Lightning routing agent
 description: >-
   Lightning routing agent for your LND node, driven from Telegram and using a
@@ -26,4 +26,4 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: [lightning]
 releaseNotes: >-
-  0.14.38: Una vendita Magma accettata ora apre il canale quando Amboss segnala di attendere l'apertura (WAITING_FOR_CHANNEL_OPEN): Amboss trattiene il pagamento dell'acquirente e paga la nostra fattura solo dopo l'apertura, mentre la versione precedente aspettava quel pagamento prima di aprire e restava bloccata. Prima dell'apertura l'app controlla che l'ordine sia nostro, che acquirente, taglia, compenso e promesse siano quelli accettati e che la fattura sia ancora pagabile per almeno un'ora; se un controllo non passa non apre e lo dice una volta. Incassa solo quando LND tiene davvero il pagamento e Amboss ha convalidato il canale. Se Amboss non paga, la vendita finisce come fallita, la fattura viene annullata e il canale resta aperto: decidi tu se chiuderlo. L'ordine in corso (637.649 sat a Chemistry Research) viene ripreso da solo dopo l'aggiornamento. Nessuna impostazione, cella o schema cambia.
+  0.14.39: Un canale venduto su Magma (o tramite LSPS1) non fa più da uscita dei nostri ribilanciamenti e dei pagamenti di cui l'app sceglie o lascia scegliere il canale (cauzioni e depositi RoboSats, depositi LN Markets, Loop Out) finché dura l'impegno con l'acquirente: il suo saldo locale è la liquidità in entrata che l'acquirente ha pagato, e svuotarlo sarebbe venir meno alla vendita. I ribilanciamenti verso quel canale e gli inoltri che lo attraversano restano liberi. Se scegli tu esplicitamente il canale venduto per un'operazione, l'app la rifiuta subito e spiega perché; se il registro della vendita non è leggibile, nessun canale fa da uscita finché non lo è. Vale già per il canale venduto oggi a Chemistry Research (637.649 sat). Nessuna impostazione o schema cambia; cambiano solo le versioni dei calcoli delle rotte di ritorno e della decisione swap.
