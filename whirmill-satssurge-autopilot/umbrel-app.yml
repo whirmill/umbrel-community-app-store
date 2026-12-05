@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-satssurge-autopilot
 category: finance
 name: SatsSurge Autopilot
-version: "0.14.37"
+version: "0.14.38"
 tagline: An evidence-driven Lightning routing agent
 description: >-
   Lightning routing agent for your LND node, driven from Telegram and using a
@@ -26,4 +26,4 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: [lightning]
 releaseNotes: >-
-  0.14.37: Gli esiti degli esperimenti (esito, bilancio a 7 e 30 giorni, bilancio dell'apertura) su canali già chiusi non arrivano più su Telegram: restano calcolati e visibili nella pagina Esperimenti e per l'assistente. Arrivano sempre quelli negativi, perché sospendono un corridoio o un peer. Il bilancio di una chiusura cooperativa arriva appena la chiusura è confermata, non più 14 giorni dopo; una chiusura forzata aspetta ancora 14 giorni, perché il suo costo on-chain non è definitivo. Sulla copia dei dati di produzione, il 28 novembre i 5 bilanci a 30 giorni su canali chiusi non vengono inviati, e le celle del kernel sono identiche alla 0.14.36. Nessuna impostazione, cella o schema cambia.
+  0.14.38: Una vendita Magma accettata ora apre il canale quando Amboss segnala di attendere l'apertura (WAITING_FOR_CHANNEL_OPEN): Amboss trattiene il pagamento dell'acquirente e paga la nostra fattura solo dopo l'apertura, mentre la versione precedente aspettava quel pagamento prima di aprire e restava bloccata. Prima dell'apertura l'app controlla che l'ordine sia nostro, che acquirente, taglia, compenso e promesse siano quelli accettati e che la fattura sia ancora pagabile per almeno un'ora; se un controllo non passa non apre e lo dice una volta. Incassa solo quando LND tiene davvero il pagamento e Amboss ha convalidato il canale. Se Amboss non paga, la vendita finisce come fallita, la fattura viene annullata e il canale resta aperto: decidi tu se chiuderlo. L'ordine in corso (637.649 sat a Chemistry Research) viene ripreso da solo dopo l'aggiornamento. Nessuna impostazione, cella o schema cambia.
