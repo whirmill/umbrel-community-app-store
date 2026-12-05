@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-simplex-turn
 category: networking
 name: SimpleX TURN Relay
-version: "4.18.0-1"
+version: "4.19.2"
 tagline: Private WebRTC media relay
 description: >-
   Runs a STUN and authenticated TURN WebRTC relay on Umbrel for SimpleX audio
@@ -20,7 +20,7 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  Updates the connection-details page sidecar from nginx 1.29.6 to the stable
-  1.30.6 Alpine image, pinned by immutable digest, for upstream nginx security
-  fixes. The relay server image, identity, state, app password, and ports are
-  unchanged.
+  Updates Coturn to 4.19.2-r0 for upstream security and DTLS fixes and the
+  connection-details page sidecar to nginx 1.30.8-alpine for upstream security
+  fixes, both pinned by immutable multi-arch digests. Preserves relay identity,
+  configuration, credentials, network restrictions, quotas, and ports.
