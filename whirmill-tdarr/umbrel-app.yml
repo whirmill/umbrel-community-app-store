@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-tdarr
 category: media
 name: Tdarr
-version: "3.07.00-1"
+version: "3.11.00"
 tagline: Distributed media transcoding and library optimization
 description: >-
   Tdarr converts and optimizes media libraries with FFmpeg and hardware
@@ -22,7 +22,9 @@ dependencies: []
 permissions:
   - GPU
 releaseNotes: >-
-  Update Tdarr to 3.07.00, where the Rust engine is the only engine. Existing
-  libraries, flows and history are kept. Authentication stays off and the
-  internal node still starts paused with one GPU transcode and one GPU health
-  check worker. Back up the app data before updating.
+  Update Tdarr from 3.07.00 to 3.11.00 with a verified immutable image digest.
+  Includes tdarr-cli, Error Reason reporting for failed transcodes and health
+  checks, Search status filters and value pickers, QSV/VAAPI support for Any-GPU
+  health checks, faster folder watching and scans, and security patches. Keeps
+  ffmpegVersion=7, authentication off, and the internal node starting paused
+  with one GPU transcode and one GPU health check worker.

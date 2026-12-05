@@ -6,7 +6,7 @@ services:
       APP_PORT: 8265
   server:
     image: >-
-      ghcr.io/haveagitgat/tdarr:3.07.00@sha256:ce61af20247825024b790d879ad305411c7e07092e88b4cdf5c686e8dafcf8c0
+      ghcr.io/haveagitgat/tdarr:3.11.00@sha256:c6af95b1f9392d0590fbc7a0ff97f6c208ca1f3e5cc770d0c6fec5785c23caf9
     restart: unless-stopped
     environment:
       TZ: Europe/Rome
