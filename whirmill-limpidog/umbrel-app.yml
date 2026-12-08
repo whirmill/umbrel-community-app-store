@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-limpidog
 category: files
 name: Limpidog
-version: "2.29.3"
+version: "2.30.0"
 tagline: Self-hosted operations for Limpidog
 description: >-
   Runs Limpidog as one Umbrel app: a single server container serves the
@@ -23,4 +23,4 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  Nuovo comando per reimpostare la password di un utente della dashboard, che non ha né cambio né recupero della password: dal nodo, docker exec -it whirmill-limpidog_server_1 limpidog --reset-password <email> chiede due volte la nuova password senza mostrarla. Le passkey restano valide.
+  Coda di revisione dei dati dei clienti sul bot Telegram: con /revisione arriva una scheda alla volta con la domanda, il dato di oggi nel CRM, la proposta e la frase della chat da cui viene, e i pulsanti Sì, No, Correggi e Dopo; ogni sì segue le regole dell'import della revisione clienti e resta nel registro. Le proposte si caricano dal nodo con --load-review-proposals.
