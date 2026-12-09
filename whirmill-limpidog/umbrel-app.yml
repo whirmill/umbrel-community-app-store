@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-limpidog
 category: files
 name: Limpidog
-version: "2.33.0"
+version: "2.34.0"
 tagline: Self-hosted operations for Limpidog
 description: >-
   Runs Limpidog as one Umbrel app: a single server container serves the
@@ -23,4 +23,4 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  La nuova struttura dei dati si riempie con i dati di oggi e resta allineata a ogni modifica, con un controllo continuo che i due coincidano. Arriva la sezione «Tutti i dati» per cercare e consultare ogni scheda con il suo storico (in sola lettura per ora). Un account operatore non vede più importi e vede solo le pagine che può usare. Per il resto l'app funziona come prima.
+  Primo passaggio della nuova struttura dei dati: impostazioni, catalogo e prezzi, contenuti del sito, regole di durata e zone passano alla nuova struttura, con lo storico di ogni modifica. L'assistente può proporre modifiche a impostazioni, catalogo e contenuti, che diventano effettive solo dopo l'approvazione. Da «Tutti i dati» si possono modificare questi record. Le durate restano quelle della tabella.
