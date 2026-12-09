@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-limpidog
 category: files
 name: Limpidog
-version: "2.32.0"
+version: "2.33.0"
 tagline: Self-hosted operations for Limpidog
 description: >-
   Runs Limpidog as one Umbrel app: a single server container serves the
@@ -23,4 +23,4 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  Seconda parte della nuova struttura dei dati: il database riceve il modello completo dei dati (tipi e relazioni), ancora senza righe. Arriva la pagina «Approvazioni» per le modifiche da approvare, che compare solo quando c'è qualcosa da decidere, e l'interruttore «L'agente legge tutti i dati» in Impostazioni › Funzionalità, per ora spento. Per il resto l'app funziona come prima.
+  La nuova struttura dei dati si riempie con i dati di oggi e resta allineata a ogni modifica, con un controllo continuo che i due coincidano. Arriva la sezione «Tutti i dati» per cercare e consultare ogni scheda con il suo storico (in sola lettura per ora). Un account operatore non vede più importi e vede solo le pagine che può usare. Per il resto l'app funziona come prima.
