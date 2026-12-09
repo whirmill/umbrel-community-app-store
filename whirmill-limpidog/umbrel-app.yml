@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-limpidog
 category: files
 name: Limpidog
-version: "2.40.0"
+version: "2.41.0"
 tagline: Self-hosted operations for Limpidog
 description: >-
   Runs Limpidog as one Umbrel app: a single server container serves the
@@ -23,4 +23,4 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  Preparazione al passaggio del calendario: le prenotazioni scritte a mano nel calendario reale che nell'app non ci sono diventano appuntamenti dell'app, con cliente, cani, servizi e prezzo quando si riconoscono con certezza; il resto resta «da completare».
+  Appuntamenti, pagamenti, link di pagamento, indisponibilità e proposte passano al nuovo modello dei dati: Agenda, incassi e calendario funzionano come prima. Lo stato della sincronizzazione con Google Calendar e BTCPay è tenuto in un posto solo, e lo storico delle modifiche è completo per ogni dato.
