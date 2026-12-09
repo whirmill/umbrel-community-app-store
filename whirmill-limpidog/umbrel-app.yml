@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-limpidog
 category: files
 name: Limpidog
-version: "2.34.0"
+version: "2.35.0"
 tagline: Self-hosted operations for Limpidog
 description: >-
   Runs Limpidog as one Umbrel app: a single server container serves the
@@ -23,4 +23,4 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  Primo passaggio della nuova struttura dei dati: impostazioni, catalogo e prezzi, contenuti del sito, regole di durata e zone passano alla nuova struttura, con lo storico di ogni modifica. L'assistente può proporre modifiche a impostazioni, catalogo e contenuti, che diventano effettive solo dopo l'approvazione. Da «Tutti i dati» si possono modificare questi record. Le durate restano quelle della tabella.
+  I messaggi WhatsApp, anche quelli della cronologia importata, sono collegati al cliente quando il numero corrisponde con certezza, così l'assistente può rispondere su ogni cliente. Le conversazioni si collegano al cliente da sole o arrivano come proposta da approvare. /revisione e la pagina «Approvazioni» lavorano sulle stesse modifiche da approvare; le voci aperte restano dove erano.
