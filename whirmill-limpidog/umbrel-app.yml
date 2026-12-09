@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-limpidog
 category: files
 name: Limpidog
-version: "2.42.0"
+version: "2.43.1"
 tagline: Self-hosted operations for Limpidog
 description: >-
   Runs Limpidog as one Umbrel app: a single server container serves the
@@ -23,4 +23,4 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  WhatsApp, calendario, pagamenti BTCPay, geocodifica e notifiche lavorano direttamente sul nuovo modello dei dati, più veloci. Un messaggio WhatsApp proposto dall'assistente parte quando lo approvi e la scheda mostra subito l'esito. In «Tutti i dati» si possono creare e modificare i dati semplici con moduli guidati.
+  Le automazioni interne (proposte di orari, indicatori, obiettivi, panoramica, livelli dei clienti) lavorano direttamente sul nuovo modello dei dati e si aggiornano solo quando cambia qualcosa che le riguarda. Ogni ora un controllo verifica che i dati siano coerenti.
