@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-limpidog
 category: files
 name: Limpidog
-version: "2.41.1"
+version: "2.41.2"
 tagline: Self-hosted operations for Limpidog
 description: >-
   Runs Limpidog as one Umbrel app: a single server container serves the
@@ -23,4 +23,4 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  Correzione di prestazioni: dopo l'ultimo aggiornamento il bot Telegram rileggeva gli appuntamenti uno alla volta a ogni giro e teneva il server occupato; ora li legge in una volta sola e usa molta meno memoria.
+  Correzione di prestazioni: le schede di Telegram si aggiornano quando cambia qualcosa invece di ricalcolarsi ogni mezzo secondo, così il server resta libero.
