@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-limpidog
 category: files
 name: Limpidog
-version: "2.35.0"
+version: "2.36.0"
 tagline: Self-hosted operations for Limpidog
 description: >-
   Runs Limpidog as one Umbrel app: a single server container serves the
@@ -23,4 +23,4 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  I messaggi WhatsApp, anche quelli della cronologia importata, sono collegati al cliente quando il numero corrisponde con certezza, così l'assistente può rispondere su ogni cliente. Le conversazioni si collegano al cliente da sole o arrivano come proposta da approvare. /revisione e la pagina «Approvazioni» lavorano sulle stesse modifiche da approvare; le voci aperte restano dove erano.
+  Finanza, asset e manutenzioni, costi ricorrenti, regime fiscale, soci, prestiti e finanziamenti, piano e obiettivi del mese passano al nuovo modello dei dati: pagine e numeri restano gli stessi, al centesimo. L'assistente propone spese, manutenzioni e obiettivi come modifiche da approvare in «Approvazioni».
