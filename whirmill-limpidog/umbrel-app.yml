@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-limpidog
 category: files
 name: Limpidog
-version: "2.36.0"
+version: "2.37.0"
 tagline: Self-hosted operations for Limpidog
 description: >-
   Runs Limpidog as one Umbrel app: a single server container serves the
@@ -23,4 +23,4 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  Finanza, asset e manutenzioni, costi ricorrenti, regime fiscale, soci, prestiti e finanziamenti, piano e obiettivi del mese passano al nuovo modello dei dati: pagine e numeri restano gli stessi, al centesimo. L'assistente propone spese, manutenzioni e obiettivi come modifiche da approvare in «Approvazioni».
+  Clienti, cani, recapiti, lead, preventivi, feedback delle visite, livelli, crediti, premi e preferenze di notifica passano al nuovo modello dei dati: le pagine restano le stesse. Le unioni di clienti e di cani lasciano una traccia nello storico. L'assistente propone clienti, cani, recapiti e preventivi come modifiche da approvare in «Approvazioni».
