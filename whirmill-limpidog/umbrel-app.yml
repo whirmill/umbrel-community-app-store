@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-limpidog
 category: files
 name: Limpidog
-version: "2.38.0"
+version: "2.39.0"
 tagline: Self-hosted operations for Limpidog
 description: >-
   Runs Limpidog as one Umbrel app: a single server container serves the
@@ -23,4 +23,4 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  Destinazioni e richieste di geocodifica passano al nuovo modello dei dati: indirizzi e appuntamenti restano gli stessi. Le voci di /revisione e «Approvazioni», una volta approvate, aggiornano direttamente i dati. L'elenco degli account è visibile solo a chi può gestirli.
+  Conversazioni, messaggi WhatsApp, analisi, bozze e notifiche passano al nuovo modello dei dati: chat, risposte e notifiche funzionano come prima. La coda di invio di WhatsApp e la consegna delle notifiche hanno ora tabelle dedicate, e l'aggiornamento aspetta che nessun messaggio sia in invio.
