@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-limpidog
 category: files
 name: Limpidog
-version: "2.44.0"
+version: "2.45.1"
 tagline: Self-hosted operations for Limpidog
 description: >-
   Runs Limpidog as one Umbrel app: a single server container serves the
@@ -23,4 +23,4 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  L'assistente usa gli stessi strumenti di lettura per tutti i dati, con risposte più complete. Le sue istruzioni e il glossario sono dati che modificano solo owner o admin. Le chat vecchie con l'assistente restano consultabili in sola lettura; le nuove conversazioni ripartono da una chat nuova.
+  Destinazioni, conversazioni, appuntamenti e pagamenti leggono e scrivono direttamente il nuovo modello dei dati, con pagine più veloci (agenda del mese e appuntamenti circa il 40% in meno). I dati rimasti solo nelle tabelle vecchie, come gli storici e i riferimenti agli eventi del vecchio calendario, passano nel nuovo modello senza perdere nulla.
