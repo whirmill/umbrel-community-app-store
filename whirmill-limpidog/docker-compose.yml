@@ -7,7 +7,7 @@ services:
       APP_PORT: 4001
 
   server:
-    image: ghcr.io/whirmill/limpidog-crm:2.46.1@sha256:51622eab14b509d16009c192d47e68b463f39a085c84c287c1f5a47ded71e28e
+    image: ghcr.io/whirmill/limpidog-crm:2.47.0@sha256:8405afb5d7d3394522efba7bbe057906b99de1aefffd5c47fda668d1e7442b48
     container_name: whirmill-limpidog_server_1
     restart: on-failure
     init: true
