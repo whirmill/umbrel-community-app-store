@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-limpidog
 category: files
 name: Limpidog
-version: "2.46.0"
+version: "2.46.1"
 tagline: Self-hosted operations for Limpidog
 description: >-
   Runs Limpidog as one Umbrel app: a single server container serves the
@@ -23,4 +23,4 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  Impostazioni, catalogo, finanza, asset, piano e clienti lavorano direttamente sul nuovo modello dei dati: la pagina clienti è molto più veloce. Unire o dividere clienti dalla revisione tiene collegate visite e feedback, e la modifica di una visita non perde più il cliente o gli animali collegati.
+  L'assistente risponde a Pamela in italiano semplice, con i risultati prima e senza termini tecnici (i dettagli solo se li chiedi); all'amministratore anche con i dettagli tecnici. Gli indicatori calcolati in automatico contano di nuovo i servizi delle visite recuperate dal vecchio calendario.
