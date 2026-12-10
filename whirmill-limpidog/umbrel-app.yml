@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-limpidog
 category: files
 name: Limpidog
-version: "2.47.0"
+version: "2.47.1"
 tagline: Self-hosted operations for Limpidog
 description: >-
   Runs Limpidog as one Umbrel app: a single server container serves the
@@ -23,4 +23,4 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  Pulizia finale del nuovo modello dei dati: le vecchie tabelle e le viste di passaggio vengono rimosse (quello che serviva era già stato trasferito), e all'avvio un controllo verifica che il database contenga solo ciò che deve. Nulla cambia nell'uso quotidiano.
+  Correzioni e velocizzazioni dopo il passaggio al grafo di entità: gli aggiornamenti di movimenti, manutenzioni e altri record storici conservano i loro riferimenti e chiavi precedenti; un account operatore non vede importi o sconti neppure nelle interrogazioni SQL dell'assistente (viste rigenerate automaticamente all'avvio); i campi tecnici storici restano nascosti in «Tutti i dati» e nella scheda dell'assistente; nuovo indice sui changeset e letture degli appuntamenti più rapide su Agenda e Telegram.
