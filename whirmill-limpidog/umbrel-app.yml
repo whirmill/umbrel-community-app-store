@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-limpidog
 category: files
 name: Limpidog
-version: "2.47.1"
+version: "2.47.2"
 tagline: Self-hosted operations for Limpidog
 description: >-
   Runs Limpidog as one Umbrel app: a single server container serves the
@@ -23,4 +23,4 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  Correzioni e velocizzazioni dopo il passaggio al grafo di entità: gli aggiornamenti di movimenti, manutenzioni e altri record storici conservano i loro riferimenti e chiavi precedenti; un account operatore non vede importi o sconti neppure nelle interrogazioni SQL dell'assistente (viste rigenerate automaticamente all'avvio); i campi tecnici storici restano nascosti in «Tutti i dati» e nella scheda dell'assistente; nuovo indice sui changeset e letture degli appuntamenti più rapide su Agenda e Telegram.
+  L'assistente sa come sono state decise le sue proposte: a ogni messaggio riceve lo stato aggiornato delle modifiche e delle conferme già decise nella stessa conversazione (applicata, rifiutata, corretta, scaduta o eseguita), che arrivino da Telegram, dalla chat o da Approvazioni, e non le descrive più come in attesa.
