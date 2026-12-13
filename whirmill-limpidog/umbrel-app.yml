@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-limpidog
 category: files
 name: Limpidog
-version: "2.47.3"
+version: "2.47.4"
 tagline: Self-hosted operations for Limpidog
 description: >-
   Runs Limpidog as one Umbrel app: a single server container serves the
@@ -23,4 +23,4 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  Rilascio di manutenzione: l'immagine ora si costruisce in modo nativo per ogni architettura (arm64 e amd64) e ognuna passa i controlli prima della pubblicazione. Nessuna novità per chi usa l'app.
+  Manutenzione interna: il grafo dei dati ora viene dal pacchetto condiviso sqlite-kernel 0.5.0, e i backup del deploy appartengono all'utente umbrel con l'elenco dei proprietari originali per il ripristino. Nessuna modifica visibile.
