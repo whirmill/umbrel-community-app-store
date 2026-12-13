@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-satssurge-autopilot
 category: finance
 name: SatsSurge Autopilot
-version: "0.14.39"
+version: "0.15.0"
 tagline: An evidence-driven Lightning routing agent
 description: >-
   Lightning routing agent for your LND node, driven from Telegram and using a
@@ -26,4 +26,4 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: [lightning]
 releaseNotes: >-
-  0.14.39: Un canale venduto su Magma (o tramite LSPS1) non fa più da uscita dei nostri ribilanciamenti e dei pagamenti di cui l'app sceglie o lascia scegliere il canale (cauzioni e depositi RoboSats, depositi LN Markets, Loop Out) finché dura l'impegno con l'acquirente: il suo saldo locale è la liquidità in entrata che l'acquirente ha pagato, e svuotarlo sarebbe venir meno alla vendita. I ribilanciamenti verso quel canale e gli inoltri che lo attraversano restano liberi. Se scegli tu esplicitamente il canale venduto per un'operazione, l'app la rifiuta subito e spiega perché; se il registro della vendita non è leggibile, nessun canale fa da uscita finché non lo è. Vale già per il canale venduto oggi a Chemistry Research (637.649 sat). Nessuna impostazione o schema cambia; cambiano solo le versioni dei calcoli delle rotte di ritorno e della decisione swap.
+  0.15.0: Prima fase del grafo dei dati. Il kernel passa alla versione 0.3.0 e il database allo schema 17, che rinomina la cattura del grafo Lightning in ln_graph_nodes e prepara, ancora inattive, le tabelle del grafo delle entità (tipi, collegamenti, versioni, modifiche da approvare). Nulla le usa ancora: comportamento, limiti e mandato non cambiano. Alcuni calcoli del kernel che leggono la cattura del grafo si ricalcolano una volta. All'avvio l'app salva una copia dei database prima della migrazione; la 0.14.39 non apre lo schema 17, quindi un ritorno indietro richiede il backup fatto prima dell'aggiornamento.
