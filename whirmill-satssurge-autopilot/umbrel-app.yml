@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-satssurge-autopilot
 category: finance
 name: SatsSurge Autopilot
-version: "0.15.0"
+version: "0.16.0"
 tagline: An evidence-driven Lightning routing agent
 description: >-
   Lightning routing agent for your LND node, driven from Telegram and using a
@@ -26,4 +26,4 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: [lightning]
 releaseNotes: >-
-  0.15.0: Prima fase del grafo dei dati. Il kernel passa alla versione 0.3.0 e il database allo schema 17, che rinomina la cattura del grafo Lightning in ln_graph_nodes e prepara, ancora inattive, le tabelle del grafo delle entità (tipi, collegamenti, versioni, modifiche da approvare). Nulla le usa ancora: comportamento, limiti e mandato non cambiano. Alcuni calcoli del kernel che leggono la cattura del grafo si ricalcolano una volta. All'avvio l'app salva una copia dei database prima della migrazione; la 0.14.39 non apre lo schema 17, quindi un ritorno indietro richiede il backup fatto prima dell'aggiornamento.
+  0.16.0: Seconda fase del grafo dei dati, in sola copia. Il kernel passa alla versione 0.9.0 e il database allo schema 20: carica i tipi del grafo delle entità e una coda che registra le modifiche ai dati attuali. Un processo in background copia nel grafo canali, decisioni, operazioni, proposte, mercati e registro, e un verificatore confronta ogni ora i dati attuali con la copia, importi in millisatoshi compresi; il risultato compare nella riga «graph» dello stato della console. I dati attuali restano l'unica fonte: comportamento, limiti, mandato e contesto dell'agente non cambiano, e strategy_review, app_settings e clock restano illeggibili per l'agente. La copia si può sospendere con graph.shadow a 0 in config/satssurge.json. All'avvio l'app salva una copia dei database prima della migrazione; la 0.15.0 non apre lo schema 20, quindi un ritorno indietro richiede il backup fatto prima dell'aggiornamento.
