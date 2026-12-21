@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-satssurge-autopilot
 category: finance
 name: SatsSurge Autopilot
-version: "0.17.0"
+version: "0.17.1"
 tagline: An evidence-driven Lightning routing agent
 description: >-
   Lightning routing agent for your LND node, driven from Telegram and using a
@@ -26,4 +26,4 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: [lightning]
 releaseNotes: >-
-  0.17.0: Terza fase del grafo dei dati: i primi dati passano davvero al grafo. Il kernel passa alla versione 0.15.0 e il database allo schema 23. Impostazioni dei modelli, strategie dei canali e dei corridoi, documenti del proprietario, ricerche e revisioni di strategia (gruppo C1), poi operazioni e piani dei canali, proposte di policy, rifornimenti, scale dei prezzi dei sink e blocchi dei canali (gruppo C2) vengono letti e scritti nel grafo con la stessa forma di prima; le copie originali restano congelate e in sola lettura. Ogni passaggio controlla che tutti i record tornino identici e si ferma se uno non torna: in quel caso l'app resta allo stato precedente. Comportamento, limiti e mandato non cambiano. All'avvio l'app salva una copia dei database prima della migrazione; la 0.16.0 non apre lo schema 21 e successivi, quindi un ritorno indietro richiede il backup fatto prima dell'aggiornamento.
+  0.17.1: Correzione dopo la 0.17.0. Quando cambia la definizione dei tipi del grafo, la copia ombra dei dati non ancora passati al grafo (mercati, swap, Loop Out e simili) viene rielaborata da capo, così prende i campi nuovi: dopo la 0.17.0 il verificatore segnalava 32 differenze su questi dati, senza effetti sul funzionamento. Nessuna modifica allo schema; comportamento, limiti e mandato non cambiano. La 0.17.0 apre lo stesso database, quindi un ritorno indietro non richiede il ripristino del backup.
