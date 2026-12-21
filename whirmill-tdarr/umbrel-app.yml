@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-tdarr
 category: media
 name: Tdarr
-version: "3.11.00"
+version: "3.14.00"
 tagline: Distributed media transcoding and library optimization
 description: >-
   Tdarr converts and optimizes media libraries with FFmpeg and hardware
@@ -22,9 +22,11 @@ dependencies: []
 permissions:
   - GPU
 releaseNotes: >-
-  Update Tdarr from 3.07.00 to 3.11.00 with a verified immutable image digest.
-  Includes tdarr-cli, Error Reason reporting for failed transcodes and health
-  checks, Search status filters and value pickers, QSV/VAAPI support for Any-GPU
-  health checks, faster folder watching and scans, and security patches. Keeps
+  Update Tdarr from 3.11.00 to 3.14.00 with a verified immutable multi-arch
+  image digest. Includes tdarr-cli with 212 commands (some task commands
+  renamed), Docker healthchecks, lower disk and CPU use with large libraries,
+  wider secret hiding in job reports and logs, faster WebUI loading, and
+  Ubuntu, Node.js and library security updates. The image no longer ships build
+  tools, npm or pip. The new MCP endpoint stays off (mcpEnabled=false). Keeps
   ffmpegVersion=7, authentication off, and the internal node starting paused
   with one GPU transcode and one GPU health check worker.
