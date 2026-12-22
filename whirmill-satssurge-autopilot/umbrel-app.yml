@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-satssurge-autopilot
 category: finance
 name: SatsSurge Autopilot
-version: "0.18.0"
+version: "0.19.0"
 tagline: An evidence-driven Lightning routing agent
 description: >-
   Lightning routing agent for your LND node, driven from Telegram and using a
@@ -26,4 +26,4 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: [lightning]
 releaseNotes: >-
-  0.18.0: Terza tappa del passaggio al nuovo sistema dei dati. I dati dei mercati (LN Markets, Loop Out, ordini LSPS1, noleggi e vendite Magma, swap RoboSats) ora vivono nel grafo, come già le impostazioni, le strategie e le operazioni sui canali dalla 0.17.0. Le informazioni riservate (hash di pagamento, indirizzi, dati di recupero dei Loop Out) sono marcate come segrete e restano invisibili all'agente. I controlli periodici (come lo stato di un'offerta o di uno swap) non generano più una nuova versione dei dati a ogni passaggio. Corretto anche un difetto che, dopo il passaggio, avrebbe mostrato alcuni pagamenti di SatsSurge tra i "Pagamenti esterni". Comportamento, limiti e mandato non cambiano. Al primo avvio il database viene aggiornato in pochi secondi; la 0.17.x non può aprire il database aggiornato, quindi un ritorno indietro richiede il ripristino del backup pre-aggiornamento.
+  0.19.0: Quarta tappa del passaggio al nuovo sistema dei dati. Le valutazioni ora vivono nel grafo: le valutazioni iniziali delle decisioni, le finestre a 7 e 30 giorni, le valutazioni dei canali, le baseline delle fee e i verdetti del valutatore. Decisioni, operazioni e proposte restano dove sono fino alla prossima tappa. In più, una proposta dell'agente che il nuovo sistema non saprebbe salvare viene rifiutata prima di qualsiasi esecuzione, invece di bloccare le valutazioni dopo. Comportamento, limiti e mandato non cambiano. Al primo avvio il database viene aggiornato in pochi secondi; la 0.18.x non può aprire il database aggiornato, quindi un ritorno indietro richiede il ripristino del backup pre-aggiornamento.
