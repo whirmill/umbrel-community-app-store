@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-limpidog
 category: files
 name: Limpidog
-version: "2.48.0"
+version: "2.48.1"
 tagline: Self-hosted operations for Limpidog
 description: >-
   Runs Limpidog as one Umbrel app: a single server container serves the
@@ -23,4 +23,4 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  Un solo limite agli accessi falliti per password, passkey e Telegram, che riconosce il client dietro Cloudflare; chi ha collegato una conversazione o unito un record si legge con un nome invece che con un identificativo; aggiornamento del kernel condiviso.
+  Nessuna novità visibile: aggiornamento del kernel condiviso alla versione 0.24.0, con schema e dati invariati.
