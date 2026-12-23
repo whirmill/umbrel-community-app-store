@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-satssurge-autopilot
 category: finance
 name: SatsSurge Autopilot
-version: "0.22.0"
+version: "0.23.0"
 tagline: An evidence-driven Lightning routing agent
 description: >-
   Lightning routing agent for your LND node, driven from Telegram and using a
@@ -26,4 +26,4 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: [lightning]
 releaseNotes: >-
-  0.22.0: Nuova regola per le chiusure dei canali. Ogni chiusura, da qualunque parte arrivi, aspetta la tua approvazione esplicita e non viene mai eseguita allo scadere di una finestra di veto. Un'apertura negativa dopo 30 giorni non basta più per proporre di chiudere il canale: servono almeno 60 giorni di vita, un ribasso di fee provato e misurato per 14 giorni (sotto i 100 ppm non serve), nessun rifiuto recente su quel peer, e un'apertura con domanda misurata che valga almeno il doppio del costo, oppure 90 giorni di capitale fermo. Per i canali nuovi fermi arriva invece, dopo due settimane, una proposta di ribasso della fee da approvare. Corretto anche un errore che poteva bloccare il calcolo dei candidati. Nessuna modifica al database: la 0.21.0 apre gli stessi dati.
+  0.23.0: Prima tappa della fase finale del passaggio al nuovo archivio a grafo. Strategie, blocchi dei canali e valutazioni vengono letti e scritti direttamente nel grafo, senza più passare dalle viste di compatibilità, e il database riceve gli indici che serviranno alle prossime tappe. Nessun cambiamento nelle decisioni, nei limiti di spesa o nelle approvazioni. Dopo l'aggiornamento non si può tornare alla 0.22 se non ripristinando il backup fatto prima dell'aggiornamento.
