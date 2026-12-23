@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-satssurge-autopilot
 category: finance
 name: SatsSurge Autopilot
-version: "0.27.0"
+version: "0.28.0"
 tagline: An evidence-driven Lightning routing agent
 description: >-
   Lightning routing agent for your LND node, driven from Telegram and using a
@@ -26,4 +26,4 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: [lightning]
 releaseNotes: >-
-  0.27.0: Quinta tappa della fase finale del passaggio al nuovo archivio a grafo. Il registro dei movimenti (ledger), le sue classificazioni, il budget e le statistiche leggono e scrivono direttamente nel grafo. Importi, limiti di spesa e statistiche sono identici al millisatoshi; nessun cambiamento nelle decisioni o nelle approvazioni.
+  0.28.0: Ultima tappa del passaggio al nuovo archivio a grafo. Le vecchie tabelle e viste di compatibilità vengono rimosse: tutti i dati vivono ormai solo nel grafo, e all'avvio l'app verifica che il database contenga soltanto gli oggetti previsti. Importi, limiti di spesa e statistiche sono identici; nessun cambiamento nelle decisioni o nelle approvazioni. Dopo questo aggiornamento le versioni precedenti non possono più aprire i dati: tornare indietro richiede il ripristino del backup preso prima dell'aggiornamento.
