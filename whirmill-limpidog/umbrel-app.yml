@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-limpidog
 category: files
 name: Limpidog
-version: "2.48.2"
+version: "2.48.3"
 tagline: Self-hosted operations for Limpidog
 description: >-
   Runs Limpidog as one Umbrel app: a single server container serves the
@@ -23,4 +23,4 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  Nessuna novità visibile: un database nuovo si costruisce direttamente allo schema finale e i vecchi passi di migrazione sono ritirati; schema e dati invariati.
+  Nessuna novità visibile: l'archiviazione di una scheda legge i collegamenti tramite indice (kernel 0.24.1); risultati e schema invariati.
