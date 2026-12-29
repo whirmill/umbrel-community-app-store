@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-satssurge-autopilot
 category: finance
 name: SatsSurge Autopilot
-version: "0.29.0"
+version: "0.30.1"
 tagline: An evidence-driven Lightning routing agent
 description: >-
   Lightning routing agent for your LND node, driven from Telegram and using a
@@ -26,4 +26,4 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: [lightning]
 releaseNotes: >-
-  0.29.0: Le vendite di canali (Magma e LSPS1) tornano a funzionare: la fee di apertura si stima sulla dimensione dell'ordine e, se la stima non è disponibile, l'ordine viene riprovato invece di essere rifiutato; ogni rifiuto viene avvisato subito con il motivo, le proposte di vendita arrivano anche nelle ore di quiete e, dopo una vendita andata bene, le successive si accettano da sole entro i limiti. Un canale venduto non fa più sospendere il suo peer. I candidati trovati solo dalla scansione del grafo non finanziano più swap né aperture e restano in osservazione; le aperture verso peer nuovi chiedono la tua approvazione; l'evaluator non rigiudica più gli stessi candidati ogni giorno.
+  0.30.1: I ribassi delle fee dentro il mandato diventano automatici: sopra 100 ppm il codice esegue da solo il passo in giù che prima ti chiedeva di approvare, con i controlli di sempre (passo massimo del 20%, minimo 10 ppm, almeno 48 ore tra un cambio e l'altro, mai su canali venduti o congelati) e ti avvisa a ogni ribasso. Anche i canali fermi con meno dell'80% di saldo locale possono ricevere un ribasso. I rifornimenti dei sink si adattano ai limiti invece di essere rifiutati e possono avvenire anche durante il periodo in cui il prezzo resta fermo. Le revisioni promesse vengono davvero controllate alla scadenza, e i bilanci a 7 giorni contano solo il periodo in cui la fee è rimasta quella.
