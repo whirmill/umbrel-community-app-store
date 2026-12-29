@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-satssurge-autopilot
 category: finance
 name: SatsSurge Autopilot
-version: "0.28.1"
+version: "0.29.0"
 tagline: An evidence-driven Lightning routing agent
 description: >-
   Lightning routing agent for your LND node, driven from Telegram and using a
@@ -26,4 +26,4 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: [lightning]
 releaseNotes: >-
-  0.28.1: Aggiornamento tecnico del componente condiviso che gestisce l'archivio a grafo (versione 0.24.1): alcune ricerche interne usano un indice invece di una scansione completa. Nessun cambiamento visibile, nei dati, nelle decisioni o nelle approvazioni.
+  0.29.0: Le vendite di canali (Magma e LSPS1) tornano a funzionare: la fee di apertura si stima sulla dimensione dell'ordine e, se la stima non è disponibile, l'ordine viene riprovato invece di essere rifiutato; ogni rifiuto viene avvisato subito con il motivo, le proposte di vendita arrivano anche nelle ore di quiete e, dopo una vendita andata bene, le successive si accettano da sole entro i limiti. Un canale venduto non fa più sospendere il suo peer. I candidati trovati solo dalla scansione del grafo non finanziano più swap né aperture e restano in osservazione; le aperture verso peer nuovi chiedono la tua approvazione; l'evaluator non rigiudica più gli stessi candidati ogni giorno.
