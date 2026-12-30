@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-satssurge-autopilot
 category: finance
 name: SatsSurge Autopilot
-version: "0.31.0"
+version: "0.32.0"
 tagline: An evidence-driven Lightning routing agent
 description: >-
   Lightning routing agent for your LND node, driven from Telegram and using a
@@ -26,4 +26,4 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: [lightning]
 releaseNotes: >-
-  0.31.0: Il riepilogo giornaliero può aprirsi con tre brevi paragrafi scritti da un modello: cosa ha fatto il codice e perché, cosa è in attesa e cosa lo sbloccherebbe, cosa succede dopo; i numeri li inserisce sempre il codice e, se il testo non passa i controlli, il riepilogo resta quello di sempre. La ricerca usa il modello principale e può annotare lo stato di un peer prima di una chiusura, senza mai autorizzare nulla. La revisione settimanale della strategia valuta anche i candidati in osservazione e legge ribassi automatici, scadenze e misure in ombra. Se il valutatore coincide con il modello che esegue, le azioni automatiche controllate restano ferme e lo stato lo segnala.
+  0.32.0: Per ogni candidato a un nuovo canale l'app calcola, in ombra e senza agire, se potrebbe aprirlo da sola, se servirebbe il proprietario o se va tenuto fermo; lo mostrano statistiche e rapporto. Arrivano due piloti, entrambi spenti finché il proprietario non li accende: un'apertura automatica al mese con importo e commissioni limitati, sempre dopo il valutatore, una finestra di veto di almeno 12 ore e nuovi controlli prima dell'invio; e una chiusura cooperativa di un canale inattivo scelto dal proprietario, solo per liberare i fondi di un'apertura automatica già pronta, mai forzata e mai ripetuta. Un veto, un errore o un esito incerto ferma entrambi i piloti.
