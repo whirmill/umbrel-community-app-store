@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-satssurge-autopilot
 category: finance
 name: SatsSurge Autopilot
-version: "0.30.1"
+version: "0.31.0"
 tagline: An evidence-driven Lightning routing agent
 description: >-
   Lightning routing agent for your LND node, driven from Telegram and using a
@@ -26,4 +26,4 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: [lightning]
 releaseNotes: >-
-  0.30.1: I ribassi delle fee dentro il mandato diventano automatici: sopra 100 ppm il codice esegue da solo il passo in giù che prima ti chiedeva di approvare, con i controlli di sempre (passo massimo del 20%, minimo 10 ppm, almeno 48 ore tra un cambio e l'altro, mai su canali venduti o congelati) e ti avvisa a ogni ribasso. Anche i canali fermi con meno dell'80% di saldo locale possono ricevere un ribasso. I rifornimenti dei sink si adattano ai limiti invece di essere rifiutati e possono avvenire anche durante il periodo in cui il prezzo resta fermo. Le revisioni promesse vengono davvero controllate alla scadenza, e i bilanci a 7 giorni contano solo il periodo in cui la fee è rimasta quella.
+  0.31.0: Il riepilogo giornaliero può aprirsi con tre brevi paragrafi scritti da un modello: cosa ha fatto il codice e perché, cosa è in attesa e cosa lo sbloccherebbe, cosa succede dopo; i numeri li inserisce sempre il codice e, se il testo non passa i controlli, il riepilogo resta quello di sempre. La ricerca usa il modello principale e può annotare lo stato di un peer prima di una chiusura, senza mai autorizzare nulla. La revisione settimanale della strategia valuta anche i candidati in osservazione e legge ribassi automatici, scadenze e misure in ombra. Se il valutatore coincide con il modello che esegue, le azioni automatiche controllate restano ferme e lo stato lo segnala.
