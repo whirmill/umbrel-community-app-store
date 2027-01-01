@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-satssurge-autopilot
 category: finance
 name: SatsSurge Autopilot
-version: "0.32.0"
+version: "0.33.0"
 tagline: An evidence-driven Lightning routing agent
 description: >-
   Lightning routing agent for your LND node, driven from Telegram and using a
@@ -26,4 +26,4 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: [lightning]
 releaseNotes: >-
-  0.32.0: Per ogni candidato a un nuovo canale l'app calcola, in ombra e senza agire, se potrebbe aprirlo da sola, se servirebbe il proprietario o se va tenuto fermo; lo mostrano statistiche e rapporto. Arrivano due piloti, entrambi spenti finché il proprietario non li accende: un'apertura automatica al mese con importo e commissioni limitati, sempre dopo il valutatore, una finestra di veto di almeno 12 ore e nuovi controlli prima dell'invio; e una chiusura cooperativa di un canale inattivo scelto dal proprietario, solo per liberare i fondi di un'apertura automatica già pronta, mai forzata e mai ripetuta. Un veto, un errore o un esito incerto ferma entrambi i piloti.
+  0.33.0: I ribassi automatici delle commissioni non si fermano più a 100 ppm: hanno una soglia propria, 50 ppm per impostazione (mandate.autoLoweringFloorPpm), e l'ultimo passo si ferma esattamente lì; sotto quella soglia la commissione la decide il proprietario. Le proposte che il codice prepara da solo (ribassi, aperture e chiusure di canali, gradini della scala dei prezzi) restano valide 12 ore dalla consegna invece di 30 minuti (telegram.autoProposalMinutes); quelle chieste dal proprietario e le operazioni di Magma, LSPS1, swap, Loop e LN Markets restano a 30 minuti. Quando un ribasso resta al proprietario, il messaggio dice perché; statistiche e rapporto mostrano solo le proposte di ribasso aperte o recenti con il loro stato reale, e la spiegazione del giorno conta solo le proposte che si possono approvare davvero.
