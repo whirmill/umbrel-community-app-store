@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-limpidog
 category: files
 name: Limpidog
-version: "2.48.3"
+version: "2.49.0"
 tagline: Self-hosted operations for Limpidog
 description: >-
   Runs Limpidog as one Umbrel app: a single server container serves the
@@ -23,4 +23,4 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  Nessuna novità visibile: l'archiviazione di una scheda legge i collegamenti tramite indice (kernel 0.24.1); risultati e schema invariati.
+  Le note vocali inviate dall'app WhatsApp Business vengono trascritte e lette dall'agente; gli accordi riconosciuti nelle chat si confermano anche dalla dashboard, con i messaggi citati. L'agente degli accordi non è più filtrato da regole a parole: ogni giorno e ora porta la citazione esatta del messaggio, verificata, e la conferma mostra «citazione → giorno e ora». Nuovi limiti giornalieri condivisi per le funzioni automatiche dell'agente (1000 chiamate, 2 €), con consumi e costi in Impostazioni › Funzionalità; modello dedicato più economico per le funzioni automatiche; i numeri di telefono dei clienti noti non vengono mai inviati in chiaro al modello. I telefoni del CRM usano +39 come prefisso predefinito.
