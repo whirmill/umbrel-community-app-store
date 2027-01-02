@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-satssurge-autopilot
 category: finance
 name: SatsSurge Autopilot
-version: "0.36.0"
+version: "0.37.0"
 tagline: An evidence-driven Lightning routing agent
 description: >-
   Lightning routing agent for your LND node, driven from Telegram and using a
@@ -26,4 +26,4 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: [lightning]
 releaseNotes: >-
-  0.36.0: I quattro limiti adattivi finora solo mostrati (età minima prima di giudicare un canale fermo, giorni senza domanda prima di una chiusura, recupero minimo di un candidato, passo e intervallo dei ribassi sui canali fermi) vengono calcolati prima di chi li usa e possono diventare attivi come gli altri, sempre dentro i limiti esterni del proprietario; il valutatore e gli avvisi mostrano il passo effettivo. L'acquisto di liquidità Magma riconosce il nodo di Amboss che emette le fatture e lega ogni pagamento al proprio ordine: fattura recente, ordine ricontrollato prima di pagare, e un ordine che potrebbe essere del proprietario non viene mai annullato né pagato. Nessun cambio di schema.
+  0.37.0: L'automazione completa. Le operazioni che finora spettavano solo al proprietario diventano impostazioni con una modalità automatica: l'acquisto di liquidità Magma dal miglior candidato qualificato, le chiusure cooperative proposte dalla politica, i cicli che riforniscono il canale LN Markets a secco tramite l'exchange (deposito da un canale fermo e prelievo che rientra dal canale), le prese di ordini su RoboSats. Anche le soglie di prova si possono portare a zero: i limiti adattivi agiscono dopo una verifica pulita della cella, il primo swap e la prima apertura a doppio senso non chiedono più Approva, lo stop-loss della scala dei prezzi agisce. Ogni effetto passa dal valutatore, dai budget e da un nuovo controllo all'invio; le finestre di veto seguono channels.pilotVetoQuietPush. Con i valori predefiniti il comportamento non cambia. Nessun cambio di schema.
