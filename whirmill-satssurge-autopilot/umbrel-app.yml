@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-satssurge-autopilot
 category: finance
 name: SatsSurge Autopilot
-version: "0.33.0"
+version: "0.34.0"
 tagline: An evidence-driven Lightning routing agent
 description: >-
   Lightning routing agent for your LND node, driven from Telegram and using a
@@ -26,4 +26,4 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: [lightning]
 releaseNotes: >-
-  0.33.0: I ribassi automatici delle commissioni non si fermano più a 100 ppm: hanno una soglia propria, 50 ppm per impostazione (mandate.autoLoweringFloorPpm), e l'ultimo passo si ferma esattamente lì; sotto quella soglia la commissione la decide il proprietario. Le proposte che il codice prepara da solo (ribassi, aperture e chiusure di canali, gradini della scala dei prezzi) restano valide 12 ore dalla consegna invece di 30 minuti (telegram.autoProposalMinutes); quelle chieste dal proprietario e le operazioni di Magma, LSPS1, swap, Loop e LN Markets restano a 30 minuti. Quando un ribasso resta al proprietario, il messaggio dice perché; statistiche e rapporto mostrano solo le proposte di ribasso aperte o recenti con il loro stato reale, e la spiegazione del giorno conta solo le proposte che si possono approvare davvero.
+  0.34.0: Secondo passo verso l'automazione completa. Diverse regole finora fisse diventano impostazioni del proprietario, con valori predefiniti invariati: la finestra di veto dei piloti (channels.pilotVetoHours) e se deve evitare le ore di quiete; intervallo, ampiezza e attesa dopo un rifiuto del valutatore per i ribassi automatici, con un'osservazione più breve solo dopo un nostro ribasso su un canale che non instrada; le aperture automatiche verso nodi che offrono una via di ritorno più economica (channels.autoRouteOpens); la ripartenza automatica dei piloti dopo un arresto, mai per esiti incerti o chiusure fallite. Prima di accendere quelle aperture arrivano i tetti necessari: la dimensione massima di un'apertura automatica, un budget a 30 giorni separato dalla dimensione del pilota, un budget di fee proprio per il pilota delle chiusure e un tetto all'attesa quando il valutatore non risponde. Ogni apertura automatica viene ricontrollata all'invio. I canali venduti con Magma o LSPS1 restano esclusi da chiusure e da fee oltre il tetto promesso.
