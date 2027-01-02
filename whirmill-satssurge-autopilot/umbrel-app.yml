@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-satssurge-autopilot
 category: finance
 name: SatsSurge Autopilot
-version: "0.37.0"
+version: "0.38.0"
 tagline: An evidence-driven Lightning routing agent
 description: >-
   Lightning routing agent for your LND node, driven from Telegram and using a
@@ -26,4 +26,4 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: [lightning]
 releaseNotes: >-
-  0.37.0: L'automazione completa. Le operazioni che finora spettavano solo al proprietario diventano impostazioni con una modalità automatica: l'acquisto di liquidità Magma dal miglior candidato qualificato, le chiusure cooperative proposte dalla politica, i cicli che riforniscono il canale LN Markets a secco tramite l'exchange (deposito da un canale fermo e prelievo che rientra dal canale), le prese di ordini su RoboSats. Anche le soglie di prova si possono portare a zero: i limiti adattivi agiscono dopo una verifica pulita della cella, il primo swap e la prima apertura a doppio senso non chiedono più Approva, lo stop-loss della scala dei prezzi agisce. Ogni effetto passa dal valutatore, dai budget e da un nuovo controllo all'invio; le finestre di veto seguono channels.pilotVetoQuietPush. Con i valori predefiniti il comportamento non cambia. Nessun cambio di schema.
+  0.38.0: Il kernel impara a leggere il web. Nuove celle di intelligence leggono le pagine pubbliche che il proprietario elenca (stato dei servizi, note di rilascio, documentazione) e un modello ne ricava un giudizio su ogni fornitore o peer: attivo, in calo, chiuso, inaffidabile o sconosciuto. Il codice accetta il giudizio solo se ogni affermazione cita una pagina letta e la frase citata vi compare davvero; il testo delle pagine non è mai un'istruzione. Il giudizio può solo escludere o mettere in fondo un fornitore o un peer (aperture, lease Magma, RoboSats, LN Markets, Loop), mai allargare un limite. È spento di default e parte in prova. Lo schema del database passa alla versione 36.
