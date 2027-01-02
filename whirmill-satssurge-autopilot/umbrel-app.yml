@@ -2,7 +2,7 @@ manifestVersion: 1
 id: whirmill-satssurge-autopilot
 category: finance
 name: SatsSurge Autopilot
-version: "0.34.0"
+version: "0.35.0"
 tagline: An evidence-driven Lightning routing agent
 description: >-
   Lightning routing agent for your LND node, driven from Telegram and using a
@@ -26,4 +26,4 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: [lightning]
 releaseNotes: >-
-  0.34.0: Secondo passo verso l'automazione completa. Diverse regole finora fisse diventano impostazioni del proprietario, con valori predefiniti invariati: la finestra di veto dei piloti (channels.pilotVetoHours) e se deve evitare le ore di quiete; intervallo, ampiezza e attesa dopo un rifiuto del valutatore per i ribassi automatici, con un'osservazione più breve solo dopo un nostro ribasso su un canale che non instrada; le aperture automatiche verso nodi che offrono una via di ritorno più economica (channels.autoRouteOpens); la ripartenza automatica dei piloti dopo un arresto, mai per esiti incerti o chiusure fallite. Prima di accendere quelle aperture arrivano i tetti necessari: la dimensione massima di un'apertura automatica, un budget a 30 giorni separato dalla dimensione del pilota, un budget di fee proprio per il pilota delle chiusure e un tetto all'attesa quando il valutatore non risponde. Ogni apertura automatica viene ricontrollata all'invio. I canali venduti con Magma o LSPS1 restano esclusi da chiusure e da fee oltre il tetto promesso.
+  0.35.0: Il rilascio che rende il nodo capace di evolvere da solo. I limiti principali (dimensione e numero delle aperture automatiche, budget mensili, fee dei piloti, ribassi, ribilanci giornalieri) diventano adattivi: il kernel li muove dai dati misurati, sempre dentro i limiti esterni del proprietario, prima in ombra e poi uno alla volta dopo 14 giorni senza errori; il proprietario può fermarli con /pace. L'agente può regolare quegli stessi limiti con direttive registrate e reversibili: per allentarli servono il valutatore e una finestra di veto di 2 ore, e ogni direttiva scade o si annulla da sola se i risultati peggiorano. Il pilota delle chiusure può chiudere in modo cooperativo i canali fermi da 30 giorni alla fee minima, mai quelli venduti con Magma o LSPS1. Una nuova scoperta dei peer va oltre LN Markets: classifica i nodi dal grafo e da dati pubblici, propone aperture verso peer bidirezionali e le rende automatiche dopo tre prove riuscite. Lo schema del database passa alla versione 35.
